@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tutor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <header>
+            <div class="logo">✦</div>
+            <div>
+                <h1>AI Tutor</h1>
+                <p>Your personal learning assistant</p>
+            </div>
+            <span class="status">● Online</span>
+        </header>
+
+        <main id="chat">
+            <div class="welcome">
+                <div class="welcome-icon">✦</div>
+                <h2>Hello, learner!</h2>
+                <p>Ask me anything about your study material.</p>
+            </div>
+        </main>
+
+        <section class="upload-area">
+            <label for="pdfFile">📎 Upload your PDF</label>
+            <input type="file" id="pdfFile" accept=".pdf">
+            <span id="uploadStatus">No PDF uploaded</span>
+        </section>
+
+        <form id="chatForm">
+            <input
+                type="text"
+                id="question"
+                placeholder="Ask a question..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="sendBtn">➤</button>
+        </form>
+
+        <footer>AI Tutor · Learn something new every day</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

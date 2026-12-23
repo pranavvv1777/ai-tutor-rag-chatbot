@@ -1,0 +1,45 @@
+
+[
+  {
+    "id": "img_001",
+    "filename": "VocalCordsDiagram.png",
+    "title": "Vocal Cords",
+    "keywords": ["vocal cords", "voice", "lungs", "human voice", "vibration"],
+    "description": "Air from the lungs makes vocal cords vibrate to produce the human voice."
+  },
+  {
+    "id": "img_002",
+    "filename": "VibrationOfRubberBand.png",
+    "title": "Vibration of Rubber Band",
+    "keywords": ["rubber band", "plucking", "vibration", "sound production"],
+    "description": "A stretched rubber band vibrates when plucked and produces sound."
+  },
+  {
+    "id": "img_003",
+    "filename": "ReflectionOfSound.png",
+    "title": "Oscillation Experiment",
+    "keywords": ["oscillation", "swinging", "periodic motion", "vibration"],
+    "description": "An experiment illustrating oscillatory motion."
+  },
+  {
+    "id": "img_004",
+    "filename": "MusicalInstrumentsVibrationChart.png",
+    "title": "Musical Instruments",
+    "keywords": ["sitar", "flute", "drum", "musical instruments", "vibrations"],
+    "description": "Different musical instruments produce sound through vibrating strings, air columns and membranes."
+  },
+  {
+    "id": "img_005",
+    "filename": "CompressionAndRefraction.png",
+    "title": "Compression and Rarefaction",
+    "keywords": ["compression", "rarefaction", "longitudinal wave", "sound waves"],
+    "description": "A longitudinal sound wave consists of compressions and rarefactions."
+  },
+  {
+    "id": "img_006",
+    "filename": "SchoolBellVibration.png",
+    "title": "School Bell Vibration",
+    "keywords": ["school bell", "bell", "vibration", "sound production"],
+    "description": "A school bell vibrates when struck and produces sound."
+  }
+]
