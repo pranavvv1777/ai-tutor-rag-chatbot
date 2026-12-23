@@ -24,3 +24,5 @@ env/
 # Uploaded PDFs and generated RAG data
 backend/uploads/
 backend/data/topics/
+# Uploaded sample PDF
+Sound.pdf
